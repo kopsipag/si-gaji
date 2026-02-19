@@ -1,0 +1,7 @@
+{
+  "name": "SI-GAJI PA Gresik",
+  "description": "Sistem Informasi Slip Gaji Digital untuk Pegawai Pengadilan Agama Gresik Kelas IA. Dilengkapi dengan kalkulasi otomatis, analisis pajak, dan fitur cetak slip.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
